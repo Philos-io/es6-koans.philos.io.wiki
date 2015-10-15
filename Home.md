@@ -11,10 +11,10 @@ WallabyJS is not your average test runner, It’s an **intelligent test runner**
 **continuously as you change your code.  It does that right inside your editor. **No need to switch between your
 IDE and your console.
 
-```
-WallabyJS isn’t support by all code editors yet. You can check the list of IDEs 
-supported [here](https://wallabyjs.com/) or vote here if you want them to support yours.
-```
+
+_WallabyJS isn’t support by all code editors yet. You can check the list of IDEs _
+_supported [here](https://wallabyjs.com/) or vote [here](http://wallabyjs.com/#plans) if you want them to support yours._
+
 
 ## Setting up WallabyJS for Atom.io
 
@@ -60,5 +60,4 @@ Now time to hack a bit and feel free to share with us your experience using this
 Happy Hacking!!
 
 [Philos Team](https://philos.io/)
-
 
